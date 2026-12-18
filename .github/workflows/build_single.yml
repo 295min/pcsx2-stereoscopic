@@ -1,0 +1,10 @@
+name: Build single
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    uses: ./.github/workflows/windows_build_qt.yml
+    with:
+      jobName: MSVC AVX2
+      artifactPrefixName: PCSX2-windows-Qt-x64-avx2-msvc
+      configuration: Release AVX2
